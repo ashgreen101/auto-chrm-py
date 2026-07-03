@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "k188sjlf": {
+      "profile_id": "k188sjlf",
+      "name": "4",
+      "group_name": "default",
+      "remark": "",
+      "extension_template": "metamask-only",
+      "fingerprint_template": "default",
+      "status": "idle"
+    },
+    "k188sjld": {
+      "profile_id": "k188sjld",
+      "name": "3",
+      "group_name": "default",
+      "remark": "",
+      "extension_template": "metamask-only",
+      "fingerprint_template": "default",
+      "status": "idle"
+    },
+    "k188sjlc": {
+      "profile_id": "k188sjlc",
+      "name": "2",
+      "group_name": "default",
+      "remark": "",
+      "extension_template": "metamask-only",
+      "fingerprint_template": "default",
+      "status": "idle"
+    },
+    "k188sjl9": {
+      "profile_id": "k188sjl9",
+      "name": "1",
+      "group_name": "default",
+      "remark": "",
+      "extension_template": "metamask-only",
+      "fingerprint_template": "default",
+      "status": "idle"
+    }
+  }
+}

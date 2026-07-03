@@ -1,0 +1,30 @@
+{
+  "ua": "",
+  "locale": "en-US",
+  "languages": [
+    "en-US",
+    "en"
+  ],
+  "timezone": "Asia/Shanghai",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "color_depth": 24,
+    "pixel_depth": 24
+  },
+  "platform": "Win32",
+  "hardware_concurrency": 12,
+  "device_memory": 8,
+  "max_touch_points": 0,
+  "do_not_track": null,
+  "webgl_vendor": "Google Inc. (AMD)",
+  "webgl_renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics Direct3D11 vs_5_0 ps_5_0)",
+  "geolocation": {},
+  "webrtc_policy": "default_public_interface_only",
+  "noise_seed": "3b6d05cfc7cf",
+  "template_name": "default"
+}

@@ -1,0 +1,6 @@
+APP_NAME = "Auto Chrome Runtime"
+APP_WINDOW_TITLE = "Auto Chrome Runtime"
+PROFILE_INDEX_SCHEMA_VERSION = 1
+DEFAULT_GROUP_NAME = "default"
+DEFAULT_EXTENSION_TEMPLATE = "metamask-only"
+DEFAULT_FINGERPRINT_TEMPLATE = "default"

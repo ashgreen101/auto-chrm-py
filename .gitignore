@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Runtime data — only keep profile JSON metadata, ignore everything else
+data/*
+data/**/*
+!data/profiles/
+!data/profiles/*/
+!data/profiles/*/*.json
+!data/profiles/index.json
+data/profiles/*/user_data/
+data/profiles/*/extensions/
+data/cache/
+data/reports/
+log/
+
+# User config — contains API keys, wallet passwords, and personal settings
+user_config.json
+
+# Packaging / build artifacts
+packaging/
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Environment / secrets
+.env
+.env.local

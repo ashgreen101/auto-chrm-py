@@ -1,0 +1,9 @@
+{
+  "pid": null,
+  "debug_port": null,
+  "ws_url": "",
+  "last_start_time": null,
+  "last_stop_time": null,
+  "last_known_ip": null,
+  "running": false
+}

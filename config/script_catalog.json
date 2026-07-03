@@ -1,0 +1,9 @@
+{
+    "sample_chrome_task": {
+        "display_name": "示例 Chrome 任务",
+        "category": "每日脚本",
+        "enabled": true,
+        "hidden_in_gui": false,
+        "path": "scripts/sample_chrome_task.py"
+    }
+}

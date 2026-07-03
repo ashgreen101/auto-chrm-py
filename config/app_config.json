@@ -1,0 +1,12 @@
+{
+    "chrome_path": "",
+    "default_window_margin": 12,
+    "reserved_taskbar_height": 56,
+    "extension_templates": {
+        "metamask-only": [],
+        "evm-pack": [],
+        "aptos-pack": [],
+        "full-pack": []
+    },
+    "max_workers": 6
+}
